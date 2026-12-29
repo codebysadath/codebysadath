@@ -1,76 +1,85 @@
 ## Hi there 👋
 
-<h1 align="center">Hi 👋, I'm Mohammed Sadaath Ali</h1>
-<h3 align="center">B.E. IT Graduate (2026) | AI/ML & Computer Vision Enthusiast | Full-Stack Developer</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/mohammed-sadath-ali-aa5b37254">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sadathali2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.icisec2026mjcet.in/">
-    <img src="https://img.shields.io/badge/Live_Work-ICISEC_2026-1e3a5f?style=for-the-badge" />
-  </a>
-</p>
+<!-- Animated Greeting Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=700&size=30&duration=3000&pause=1000&color=1E3A5F&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Hi%2C+I'm+Mohammed+Sadaath+Ali" alt="Welcome banner" />
 
----
+### **IT Graduate | AI, Machine Learning & Python Development**
 
-### About Me
-- 🎓 **B.E. in Information Technology** — Muffakham Jah College of Engineering & Technology (MJCET), Hyderabad (CGPA: 8.06)
-- 💼 Previously **Data Science Intern @ Prorenix** and **Python Programming Intern @ CodSoft**
-- 🤖 Focused on **AI, Machine Learning, Computer Vision, and full-stack intelligent apps**
-- 🌱 Currently exploring **Deep Learning, LLMs, RAG, and production AI deployment**
-- 🔎 **Actively seeking AI/ML Internship opportunities** (open to Hyderabad, hybrid, or remote)
+<!-- Rotating Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=0284C7&center=true&vCenter=true&width=500&lines=Building+with+Python;Exploring+AI+%26+Machine+Learning;Computer+Vision+%26+Full-Stack+Apps" alt="Typing subtitle" />
+
+<br/>
+
+<!-- Stats Badges -->
+<img src="https://img.shields.io/github/followers/codebysadath?label=FOLLOWERS&style=for-the-badge&color=0284C7&labelColor=1E3A5F" alt="Followers" />
+<img src="https://img.shields.io/github/stars/codebysadath?label=STARS&style=for-the-badge&color=0284C7&labelColor=1E3A5F" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=codebysadath&label=PROFILE%20VIEWS&style=for-the-badge&color=0284C7" alt="Profile Views" />
 
 ---
 
-### Tech Stack
+[https://img.shields.io/badge/ABOUT_ME-1E3A5F?style=for-the-badge]
 
-**Languages**  
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
-[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
+</div>
 
-**AI / ML & Data Science**  
-[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white]
-[https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white]
-[https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white]
-[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white]
-[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white]
-[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white]
+I'm **Mohammed Sadaath Ali**, an Information Technology graduate from **MJCET, Hyderabad**, with a strong interest in **Artificial Intelligence, Machine Learning, Computer Vision, and Python development**.
 
-**Web, APIs & Tools**  
-[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black]
-[https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white]
-[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black]
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
+I enjoy building practical intelligent systems—from real-time sign language recognition to predictive ML dashboards—and turning ideas into working web applications. Previously, I worked as a **Data Science Intern at Prorenix** and a **Python Programming Intern at CodSoft**. I'm currently **seeking AI/ML internship opportunities** where I can learn, contribute, and ship real-world projects.
+
+<div align="center">
 
 ---
 
-### Featured Projects
+[https://img.shields.io/badge/TECH_STACK-1E3A5F?style=for-the-badge]
+
+<br/>
+
+[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
+[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white]
+[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white]
+[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white]
+[https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white]
+[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white]
+[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white]
+[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white]
+[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB]
+[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white]
+[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white]
+[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white]
+[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black]
+[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
+
+---
+
+[https://img.shields.io/badge/FEATURED_PROJECTS-1E3A5F?style=for-the-badge]
+
+</div>
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **Employee Attrition Prediction System** | Hybrid multimodal ML model predicting employee attrition with a voice-enabled HR analytics dashboard *(Major Project)* | Python, Flask, scikit-learn |
-| **SignVerse** | Real-time ASL sign language recognition web app converting gestures into text and speech *(Presented at Envisage 2025 Expo)* | React.js, Flask, TensorFlow, OpenCV, Google TTS/STT |
-| **ICISEC 2026 Conference Website** | Responsive conference site managed from build to production deployment ([Live](https://www.icisec2026mjcet.in/)) | React, Vite, Tailwind CSS |
+| **SignVerse** | Real-time ASL sign language recognition app converting gestures into text and speech *(Envisage 2025 Expo)* | React.js, Flask, TensorFlow, OpenCV, Google TTS/STT |
+| **ICISEC 2026 Conference Website** | Responsive conference website built and deployed end-to-end ([Live](https://www.icisec2026mjcet.in/)) | React, Vite, Tailwind CSS |
 | **Fencora** | Personal finance mobile app for budgeting, expense tracking, and spending insights *(Hackathon)* | React Native, Firebase |
 
----
-
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codebysadath&show_icons=true&theme=tokyonight" alt="Sadath's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebysadath&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
-</p>
+<div align="center">
 
 ---
 
-### Connect With Me
-Open to collaborating on AI/ML, Computer Vision, and full-stack projects.  
-Reach out at **sadathali2004@gmail.com** or on [LinkedIn](https://linkedin.com/in/mohammed-sadath-ali-aa5b37254).
+[https://img.shields.io/badge/CONNECT_WITH_ME-1E3A5F?style=for-the-badge]
+
+<br/>
+
+<a href="https://linkedin.com/in/mohammed-sadath-ali-aa5b37254">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:sadathali2004@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/codebysadath">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
